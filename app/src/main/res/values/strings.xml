@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MC AI</string>
+    <string name="notification_channel_name">Offline Inference Engine</string>
+    <string name="notification_channel_desc">Keeps local GGUF inference running reliably during long generations.</string>
+</resources>
